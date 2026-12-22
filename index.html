@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101827">
 <meta name="description" content="Evidența veniturilor lui Robert și Ana">
-<title>Veniturile mele</title>
+<title>Veniturile noastre</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#131e30;--panel2:#1a2940;--text:#eef4ff;--muted:#9aabc3;--line:#2a3a53;--accent:#65d6a5;--blue:#77a9ff;--danger:#ff7d89}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#101b2d 0,#0b1220 360px);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
@@ -15,12 +15,33 @@ button,select,input{font:inherit}button{border:0;border-radius:12px;padding:11px
 .section{margin-top:14px}.people-tabs{display:grid;grid-template-columns:1fr;gap:8px;margin:0 0 14px}.nav-group{background:rgba(19,30,48,.94);border:1px solid var(--line);border-radius:14px;overflow:hidden}.nav-group summary{list-style:none;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;font-weight:800;cursor:pointer;user-select:none}.nav-group summary::-webkit-details-marker{display:none}.nav-group summary:after{content:""}.nav-chevron{color:var(--accent);font-size:18px;transition:transform .18s}.nav-group[open] .nav-chevron{transform:rotate(180deg)}.nav-subtabs{display:flex;gap:8px;flex-wrap:wrap;padding:0 12px 12px}.people-tabs button{background:var(--panel2);color:var(--muted);border:1px solid var(--line);padding:10px 13px;border-radius:10px}.people-tabs button.active{background:#24483f;color:#9cf0ca;border-color:#39775f}.person-tag{font-size:11px;color:var(--accent);font-weight:700;margin-top:3px}.combined-note{margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;color:var(--muted);font-size:12px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:13px}.section h2{font-size:17px;margin:0}.muted{color:var(--muted)}.chart-card{padding:17px 13px 12px}.ranges{display:flex;gap:6px;flex-wrap:wrap;margin:13px 0}.range{background:var(--panel2);color:var(--muted);border:1px solid var(--line);padding:7px 11px;font-size:12px;border-radius:9px}.range.active{background:#24483f;color:#9cf0ca;border-color:#39775f}.chart{width:100%;height:220px;display:block;overflow:visible}.chart text{fill:#91a4bf;font-size:10px}.chart .gridline{stroke:#2a3a53;stroke-dasharray:3 5}.chart .line{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.chart .area{fill:url(#area)}.chart .dot{fill:var(--accent);stroke:#10201d;stroke-width:2}.chart-empty{height:210px;display:grid;place-items:center;color:var(--muted);text-align:center;padding:20px}
 .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.field label{display:block;color:var(--muted);font-size:12px;margin:0 0 6px}.field input,.field select{width:100%;background:#0d1727;color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;outline:none}.field input:focus,.field select:focus{border-color:var(--accent)}.form-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.full{grid-column:1/-1}.history-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border-bottom:0}.history-title{font-weight:700}.history-meta{font-size:12px;color:var(--muted);margin-top:3px}.amount{font-weight:800;white-space:nowrap}.actions{display:flex;gap:6px;margin-top:7px;justify-content:flex-end}.empty{color:var(--muted);text-align:center;padding:25px 10px}.note{font-size:12px;color:var(--muted);line-height:1.5}.toolbar{display:flex;gap:7px;flex-wrap:wrap}.footer{margin-top:18px;text-align:center;color:#73859f;font-size:11px}
 @media(max-width:600px){.wrap{padding:17px 12px 35px}.nav-subtabs{display:grid;grid-template-columns:1fr 1fr}.nav-subtabs button{width:100%}.grid{grid-template-columns:1fr 1fr}.grid .card:last-child{grid-column:1/-1}.title{font-size:22px}.top{align-items:flex-start}.top button{font-size:12px;padding:9px}.form-grid{grid-template-columns:1fr 1fr}.card{padding:14px}.history-item{align-items:flex-start}.chart{height:190px}}
+
+/* Dark Finance Premium */
+:root{--bg:#080f1c;--panel:#111d2e;--panel2:#192a40;--text:#f2f7ff;--muted:#9aacc4;--line:rgba(143,169,202,.17);--accent:#65e0ad;--blue:#79b5ff;--danger:#ff8493}
+body{background:radial-gradient(ellipse at 12% -8%,rgba(45,117,105,.24),transparent 36%),radial-gradient(ellipse at 100% 0%,rgba(63,111,174,.18),transparent 32%),linear-gradient(180deg,#0b1727 0%,#080f1c 58%,#070d17 100%);background-attachment:fixed}
+.wrap{max-width:980px;padding-top:26px}
+.top{padding:18px 19px;border:1px solid rgba(133,167,202,.16);border-radius:22px;background:linear-gradient(125deg,rgba(23,43,61,.96),rgba(15,28,45,.92));box-shadow:0 16px 38px rgba(0,0,0,.2);margin-bottom:20px}
+.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,#79edbd,#4c9de5);box-shadow:0 7px 22px rgba(75,204,157,.2)}
+.eyebrow{letter-spacing:2px;color:#75e8b8}.title{font-size:clamp(23px,4vw,29px);letter-spacing:-.9px}
+.card,.nav-group{background:linear-gradient(145deg,rgba(19,33,52,.97),rgba(14,25,41,.97));border:1px solid rgba(139,168,201,.17);box-shadow:0 10px 28px rgba(0,0,0,.13)}
+.card{border-radius:20px}.section{margin-top:16px}
+.nav-group{border-radius:16px;transition:border-color .2s,transform .2s,background .2s}.nav-group[open]{border-color:rgba(101,224,173,.38);background:linear-gradient(145deg,rgba(22,43,57,.98),rgba(14,27,43,.98))}
+.nav-group summary{padding:16px 17px;font-size:15px}.nav-group summary span:first-child{display:flex;align-items:center;gap:11px}
+.nav-group:nth-child(1) summary span:first-child:before{content:'↗';color:#70e6b5;background:rgba(101,224,173,.12)}.nav-group:nth-child(2) summary span:first-child:before{content:'▥';color:#83b8ff;background:rgba(121,181,255,.13)}.nav-group:nth-child(3) summary span:first-child:before{content:'◉';color:#c1a4ff;background:rgba(193,164,255,.13)}
+.nav-group summary span:first-child:before{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;font-size:17px;font-weight:800}
+.nav-subtabs{padding:0 13px 14px}.people-tabs button{border-radius:12px;padding:11px 14px;transition:background .18s,border-color .18s,transform .18s}.people-tabs button.active{background:linear-gradient(135deg,rgba(47,111,87,.55),rgba(31,76,69,.65));color:#a7f4d0;border-color:rgba(101,224,173,.5);box-shadow:inset 0 0 0 1px rgba(101,224,173,.07)}
+button{transition:filter .18s,transform .18s,box-shadow .18s}button:hover{filter:brightness(1.08);transform:translateY(-1px)}button.secondary{background:linear-gradient(135deg,#20344d,#192a40);border-color:rgba(139,168,201,.2)}
+.metric{letter-spacing:-1px;font-variant-numeric:tabular-nums}.grid>.card{background:linear-gradient(145deg,rgba(27,46,66,.94),rgba(17,31,49,.96));border-color:rgba(139,168,201,.15)}
+.chart-card{background:linear-gradient(145deg,rgba(17,31,49,.98),rgba(12,23,38,.98))}.range{border-radius:10px}.range.active{background:rgba(49,113,88,.42);border-color:rgba(101,224,173,.45)}
+.field input,.field select{background:#0b1727;border-color:rgba(139,168,201,.22);border-radius:12px}.field input:focus,.field select:focus{box-shadow:0 0 0 3px rgba(101,224,173,.1)}
+.history-item{border-color:rgba(139,168,201,.13)}.history-item:hover{background:rgba(121,181,255,.035)}.combined-note{background:rgba(121,181,255,.06);border-color:rgba(121,181,255,.18)}
+@media(max-width:600px){.wrap{padding:12px 11px 30px}.top{padding:14px;border-radius:18px;margin-bottom:15px}.logo{width:43px;height:43px}.nav-group summary{padding:13px 14px}.nav-subtabs{gap:7px}.people-tabs button{font-size:13px;padding:10px 8px}.card{border-radius:17px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="top">
- <div class="brand"><div class="logo">↗</div><div><div class="eyebrow">EVIDENȚĂ PERSONALĂ</div><div class="title">Veniturile mele</div><div class="sub">Istoricul câștigurilor tale, lună de lună</div></div></div>
+ <div class="brand"><div class="logo">↗</div><div><div class="eyebrow">FINANȚELE NOASTRE</div><div class="title">Veniturile noastre</div><div class="sub">Venituri, rapoarte și economii, într-un singur loc</div></div></div>
  <button class="secondary" id="exportTop" title="Exportă o copie de siguranță">↧ Backup</button>
 </header>
 
@@ -55,7 +76,8 @@ button,select,input{font:inherit}button{border:0;border-radius:12px;padding:11px
   <div class="card"><div class="metric-label">Total Ana</div><div class="metric" id="annualAna">0 lei</div></div>
   <div class="card"><div class="metric-label">Total comun</div><div class="metric" id="annualCombined">0 lei</div></div>
  </div>
- <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;min-width:430px;font-size:13px"><thead><tr style="color:var(--muted);text-align:left;border-bottom:1px solid var(--line)"><th style="padding:10px 7px">Luna</th><th style="padding:10px 7px;text-align:right">Robert</th><th style="padding:10px 7px;text-align:right">Ana</th><th style="padding:10px 7px;text-align:right">Total lunar</th></tr></thead><tbody id="annualRows"></tbody><tfoot id="annualFoot"></tfoot></table></div>
+  <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;min-width:430px;font-size:13px"><thead><tr style="color:var(--muted);text-align:left;border-bottom:1px solid var(--line)"><th style="padding:10px 7px">Luna</th><th style="padding:10px 7px;text-align:right">Robert</th><th style="padding:10px 7px;text-align:right">Ana</th><th style="padding:10px 7px;text-align:right">Total lunar</th></tr></thead><tbody id="annualRows"></tbody></table></div>
+ <tfoot id="annualFoot"></tfoot>
 </section>
 
 <section class="card section" id="savingsSection" hidden>
@@ -118,6 +140,7 @@ button,select,input{font:inherit}button{border:0;border-radius:12px;padding:11px
 </section>
 <div class="footer">Datele se salvează în acest browser, pe acest dispozitiv. Exportă periodic un backup JSON pentru siguranță.</div>
 </div>
+
 <script>
 (()=>{
 const KEY='venituri_personale_v1';
@@ -149,12 +172,13 @@ function drawChart(data){
  const x=i=>L+(n===1?0:i*(W-L-R)/(n-1)), y=v=>T+(H-T-B)*(1-v/max);
  let grid='',labels='',points='';
  for(let j=0;j<4;j++){let v=max*j/3,yy=y(v);grid+=`<line class="gridline" x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}"/>`;labels+=`<text x="${L-7}" y="${yy+3}" text-anchor="end">${Math.round(v/1000*10)/10}k</text>`}
- data.forEach((d,i)=>{if(n<=12||i%Math.ceil(n/10)===0||i===n-1)labels+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${d.label}</text>`;points+=(i?' ':'')+x(i)+','+y(d.value)});
+ data.forEach((d,i)=>{if(n<=12||i%Math.ceil(n/10)===0||i===n-1)labels+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${d.label}</text>`});
  const line=data.map((d,i)=>`${i?'L':'M'} ${x(i)} ${y(d.value)}`).join(' ');
  const area=line+` L ${x(n-1)} ${H-B} L ${x(0)} ${H-B} Z`;
  const dots=data.map((d,i)=>`<circle class="dot" cx="${x(i)}" cy="${y(d.value)}" r="3.5"><title>${d.label}: ${money(d.value)}</title></circle>`).join('');
  $('chartArea').innerHTML=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Graficul veniturilor">${grid}${labels}<defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#65d6a5" stop-opacity=".28"/><stop offset="1" stop-color="#65d6a5" stop-opacity="0"/></linearGradient></defs><path class="area" d="${area}"/><path class="line" d="${line}"/>${dots}</svg>`;
 }
+ 
 function renderAnnual(){
  const years=[...new Set([now.getFullYear(),...entries.map(e=>Number(e.year)).filter(y=>Number.isInteger(y)&&y>=2000&&y<=2100)])].sort((a,b)=>b-a);
  const select=$('annualYear'), previous=Number(select.value);
@@ -194,8 +218,7 @@ function render(){
  document.querySelector('.chart-card').hidden=annual;
  $('incomeSection').hidden=annual||activeView==='comun';
  document.querySelector('.card.section:has(#history)').hidden=annual;
- $('peopleTabs').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.person===activeView));
- if(annual){renderAnnual();return;}
+ document.querySelectorAll('.people-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.person===activeView));
  const shown=visibleEntries();
  $('combinedNote').hidden=activeView!=='comun';
  $('formTitle').textContent=editing?'Editează venitul':(activeView==='ana'?'Adaugă un venit – Ana':'Adaugă un venit – Robert');
@@ -223,7 +246,7 @@ $('savingsForm').addEventListener('submit',e=>{e.preventDefault();const amount=N
 function resetSavingsForm(){$('savingsForm').reset();$('savingsMonth').value=now.getMonth();$('savingsEntryYear').value=now.getFullYear();savingsEditing=null;$('savingsSaveBtn').textContent='+ Salvează operațiunea';$('savingsCancelEdit').hidden=true}
 $('savingsCancelEdit').onclick=resetSavingsForm;
 $('savingsHistory').addEventListener('click',e=>{const ed=e.target.closest('[data-savings-edit]'),del=e.target.closest('[data-savings-delete]');if(ed){const x=savings.find(a=>a.id===ed.dataset.savingsEdit);if(!x)return;savingsEditing=x.id;$('savingsType').value=x.type;$('savingsCurrency').value=x.currency;$('savingsAmount').value=x.amount;$('savingsMonth').value=x.month;$('savingsEntryYear').value=x.year;$('savingsDescription').value=x.description||'';$('savingsSaveBtn').textContent='Salvează modificările';$('savingsCancelEdit').hidden=false;window.scrollTo({top:$('savingsForm').getBoundingClientRect().top+window.scrollY-20,behavior:'smooth'})}if(del&&confirm('Ștergi această operațiune?')){savings=savings.filter(a=>a.id!==del.dataset.savingsDelete);saveSavings()}});
-function exportData(){const blob=new Blob([JSON.stringify({app:'Veniturile mele',version:3,entries,savings},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='backup-venituri-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(url)}
+function exportData(){const blob=new Blob([JSON.stringify({app:'Veniturile noastre',version:3,entries,savings},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='backup-venituri-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(url)}
 $('exportBtn').onclick=exportData;$('exportTop').onclick=exportData;
 $('importBtn').onclick=()=>$('importFile').click();
 $('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text()),arr=Array.isArray(obj)?obj:obj.entries;if(!Array.isArray(arr))throw Error();if(!confirm('Importul va înlocui înregistrările existente. Continui?'))return;entries=arr.filter(x=>x&&Number(x.amount)>0&&Number.isInteger(+x.year)&&Number.isInteger(+x.month)&&+x.month>=0&&+x.month<12).map(x=>({...x,id:String(x.id||Date.now()+Math.random()),person:x.person==='ana'?'ana':'robert'}));if(!Array.isArray(obj)&&Array.isArray(obj.savings))savings=obj.savings.filter(x=>x&&Number(x.amount)>0&&Number.isInteger(+x.year)&&Number.isInteger(+x.month)&&+x.month>=0&&+x.month<12&&['RON','EUR'].includes(x.currency)&&['deposit','withdrawal'].includes(x.type));localStorage.setItem(SAVINGS_KEY,JSON.stringify(savings));save();alert('Backup importat cu succes.')}catch(err){alert('Fișierul nu pare a fi un backup valid.')}e.target.value=''};
@@ -231,4 +254,5 @@ $('peopleTabs').addEventListener('click',e=>{const summary=e.target.closest('sum
 load();loadSavings();render();
 })();
 </script>
-</body></html>
+</body>
+</html>
