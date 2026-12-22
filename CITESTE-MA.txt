@@ -1,0 +1,14 @@
+VENITURILE MELE — pachet PWA
+
+Conține:
+- index.html: aplicația
+- manifest.webmanifest: identitatea aplicației instalabile
+- sw.js: cache offline
+- icons/: pictogramele aplicației
+
+IMPORTANT:
+Pentru instalarea ca PWA pe Android, fișierele trebuie publicate la o adresă HTTPS.
+Pachetul nu conține cont, server sau sincronizare online. Înregistrările sunt salvate local în browserul/dispozitivul pe care le introduci.
+Exportă periodic backupul JSON din aplicație.
+
+Publicare gratuită posibilă: GitHub Pages sau Cloudflare Pages. După publicare, deschide adresa HTTPS în Chrome pe telefon, apoi meniul ⋮ > „Instalează aplicația” / „Adaugă la ecranul de pornire”.
