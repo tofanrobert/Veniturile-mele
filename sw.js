@@ -1,5 +1,5 @@
 
-const CACHE = "venituri-mele-v7";
+const CACHE = "venituri-mele-v8";
 const ASSETS = [
   "./",
   "./index.html",
